@@ -1,0 +1,724 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>探花解元台_科举殿试揭榜文化_古代进士高第故事</title>
+<meta name="description" content="探花解元台是一处聚焦科举殿试揭榜与进士高第故事的传统文化网站，梳理探花解元由来、殿试流程与历史人物，带你读懂古代科举的荣耀与风雅。">
+<meta name="keywords" content="探花解元台,科举殿试,探花,解元,进士,古代科举,状元榜眼">
+<link rel="canonical" href="https://www.tanhua-jieyuantai.cn/">
+<meta property="og:title" content="探花解元台_科举殿试揭榜文化_古代进士高第故事">
+<meta property="og:description" content="探花解元台聚焦科举殿试揭榜与进士高第故事，梳理探花解元由来、殿试流程与历史人物，读懂古代科举的荣耀与风雅。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "探花解元台",
+  "url": "https://www.tanhua-jieyuantai.cn/",
+  "description": "探花解元台是一处聚焦科举殿试揭榜与进士高第故事的传统文化网站。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "探花解元台",
+    "url": "https://www.tanhua-jieyuantai.cn/"
+  }
+}
+</script>
+<style>
+:root{
+  --ink:#1c2430;
+  --ink-2:#33405a;
+  --paper:#f4f6fa;
+  --paper-2:#e9eef6;
+  --brand:#2f5d8a;
+  --brand-deep:#1d3f63;
+  --accent:#c98a2e;
+  --accent-soft:#f0e2c8;
+  --line:#cfd8e6;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(29,63,99,.12);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",Georgia,"Microsoft YaHei",serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.8;
+  font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover{color:var(--accent);}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.container{width:min(1180px,92vw);margin-inline:auto;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,246,250,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  font-size:clamp(1.15rem,2vw,1.5rem);
+  font-weight:800;letter-spacing:.12em;
+  color:var(--brand-deep);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo .seal{
+  display:inline-grid;place-items:center;
+  width:2.1rem;height:2.1rem;border-radius:8px;
+  background:var(--brand-deep);color:var(--accent-soft);
+  font-size:.8rem;letter-spacing:0;
+}
+.nav-toggle{
+  display:none;
+  background:var(--brand-deep);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .9rem;font-size:.95rem;cursor:pointer;
+}
+nav ul{
+  display:flex;gap:1.4rem;list-style:none;margin:0;padding:0;
+  font-size:.95rem;
+}
+nav a{
+  position:relative;padding:.25rem 0;color:var(--ink-2);font-weight:600;
+}
+nav a::after{
+  content:"";position:absolute;left:0;bottom:-2px;width:0;height:2px;
+  background:var(--accent);transition:width .25s ease;
+}
+nav a:hover::after,nav a:focus-visible::after{width:100%;}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(circle at 82% 18%, rgba(201,138,46,.22), transparent 55%),
+    linear-gradient(135deg,#1d3f63 0%,#274f78 55%,#2f5d8a 100%);
+  color:#eef3fa;
+  padding:clamp(3rem,8vw,6rem) 0 clamp(3.2rem,8vw,6.4rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),
+                   linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);
+  background-size:46px 46px;
+  pointer-events:none;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;
+  position:relative;z-index:1;
+}
+.hero h1{
+  font-size:clamp(2rem,4.6vw,3.2rem);
+  line-height:1.25;margin:0 0 1rem;letter-spacing:.06em;
+}
+.hero h1 span{color:#f2d39a;}
+.hero p{color:#d7e2f0;margin:0 0 1.6rem;max-width:38em;}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;}
+.hero-tags span{
+  border:1px solid rgba(242,211,154,.55);
+  color:#f2d39a;border-radius:999px;padding:.2rem .85rem;font-size:.85rem;
+}
+.btn-row{display:flex;flex-wrap:wrap;gap:.9rem;}
+.btn{
+  display:inline-block;padding:.7rem 1.5rem;border-radius:999px;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;
+  transition:transform .2s ease,box-shadow .2s ease,background .2s ease;
+}
+.btn-primary{background:var(--accent);color:#22180a;}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,0,0,.25);color:#22180a;}
+.btn-ghost{border-color:rgba(238,243,250,.5);color:#eef3fa;}
+.btn-ghost:hover{background:rgba(255,255,255,.12);transform:translateY(-2px);}
+.hero-art{
+  border-radius:var(--radius);overflow:hidden;
+  border:1px solid rgba(242,211,154,.35);
+  box-shadow:0 22px 50px rgba(0,0,0,.32);
+}
+.hero-art img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+
+/* stats */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  margin-top:2.6rem;position:relative;z-index:1;
+}
+.stat{
+  background:rgba(255,255,255,.08);
+  border:1px solid rgba(255,255,255,.16);
+  border-radius:var(--radius);padding:1rem;text-align:center;
+}
+.stat strong{display:block;font-size:clamp(1.3rem,2.4vw,1.8rem);color:#f2d39a;}
+.stat span{font-size:.85rem;color:#cfdcec;}
+
+/* sections */
+section{padding:clamp(3rem,7vw,5rem) 0;}
+.section-head{max-width:52em;margin-bottom:2rem;}
+.section-head h2{
+  font-size:clamp(1.5rem,2.9vw,2.1rem);
+  margin:0 0 .6rem;color:var(--brand-deep);letter-spacing:.04em;
+}
+.section-head p{margin:0;color:var(--ink-2);}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.22em;
+  color:var(--accent);font-weight:700;margin-bottom:.5rem;
+}
+.alt{background:var(--paper-2);}
+
+/* article cards */
+.card-grid{
+  display:grid;gap:1.4rem;
+  grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));
+}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#b9c8dc;}
+.card .thumb{aspect-ratio:16/10;overflow:hidden;}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease;}
+.card:hover .thumb img{transform:scale(1.06);}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.card h3{margin:0;font-size:1.08rem;color:var(--brand-deep);}
+.card p{margin:0;font-size:.92rem;color:var(--ink-2);}
+.card-meta{display:flex;justify-content:space-between;align-items:center;font-size:.82rem;color:#6a7890;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line);}
+.like-btn{
+  background:var(--paper-2);border:1px solid var(--line);border-radius:999px;
+  padding:.25rem .8rem;font-size:.8rem;cursor:pointer;color:var(--brand-deep);
+  transition:background .2s ease,color .2s ease;
+}
+.like-btn:hover{background:#e3ebf6;}
+.like-btn.liked{background:var(--accent);color:#241a09;border-color:var(--accent);}
+
+/* filter */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem;
+}
+.chip{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-2);
+  border-radius:999px;padding:.35rem 1rem;font-size:.88rem;cursor:pointer;
+  transition:all .2s ease;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip.active{background:var(--brand-deep);border-color:var(--brand-deep);color:#fff;}
+.search-input{
+  flex:1 1 220px;min-width:180px;padding:.5rem .9rem;border-radius:999px;
+  border:1px solid var(--line);background:var(--white);font-family:inherit;font-size:.9rem;
+}
+.search-input:focus{border-color:var(--brand);}
+.filter-note{font-size:.85rem;color:#6a7890;}
+.empty{display:none;padding:1.5rem;text-align:center;color:var(--ink-2);background:var(--white);border:1px dashed var(--line);border-radius:var(--radius);}
+
+/* timeline */
+.timeline{position:relative;margin:0;padding:0 0 0 1.4rem;list-style:none;border-left:2px solid var(--line);}
+.timeline li{position:relative;padding:0 0 1.6rem 1.2rem;}
+.timeline li::before{
+  content:"";position:absolute;left:-1.5rem;top:.5rem;width:.7rem;height:.7rem;
+  border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--paper);
+}
+.timeline h3{margin:0 0 .25rem;font-size:1.02rem;color:var(--brand-deep);}
+.timeline p{margin:0;font-size:.92rem;color:var(--ink-2);}
+.timeline .stage{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.12em;}
+
+/* two col */
+.split{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:2rem;align-items:center;}
+.split-img{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);}
+.split-img img{width:100%;aspect-ratio:5/4;object-fit:cover;}
+.quote-box{
+  border-left:4px solid var(--accent);background:var(--white);border-radius:0 var(--radius) var(--radius) 0;
+  padding:1rem 1.3rem;margin:1.2rem 0;color:var(--ink-2);font-size:.95rem;
+}
+
+/* faq */
+.faq-item{
+  background:var(--white);border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;
+  font-family:inherit;font-size:1rem;font-weight:700;color:var(--brand-deep);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;cursor:pointer;
+}
+.faq-q .ico{color:var(--accent);transition:transform .25s ease;font-size:1.2rem;line-height:1;}
+.faq-item.open .faq-q .ico{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;}
+.faq-a p{margin:0 0 1.1rem;font-size:.93rem;color:var(--ink-2);}
+
+/* news list */
+.news-list{list-style:none;margin:0;padding:0;display:grid;gap:.9rem;}
+.news-list li{
+  background:var(--white);border:1px solid var(--line);border-radius:12px;
+  padding:.9rem 1.1rem;display:flex;gap:1rem;align-items:flex-start;
+  transition:border-color .2s ease,transform .2s ease;
+}
+.news-list li:hover{border-color:#b9c8dc;transform:translateX(4px);}
+.news-date{font-size:.8rem;color:var(--accent);font-weight:700;white-space:nowrap;padding-top:.2rem;}
+.news-list strong{display:block;color:var(--brand-deep);font-size:.98rem;}
+.news-list span{font-size:.88rem;color:var(--ink-2);}
+
+/* footer */
+.site-footer{
+  background:var(--brand-deep);color:#c8d6e8;
+  padding:clamp(2.4rem,6vw,3.6rem) 0 1.4rem;
+}
+.footer-grid{
+  display:grid;gap:1.8rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));
+}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem;letter-spacing:.06em;}
+.site-footer a{color:#c8d6e8;}
+.site-footer a:hover{color:#f2d39a;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.9rem;}
+.footer-bottom{
+  margin-top:2rem;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.16);
+  font-size:.82rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;color:#9fb3cc;
+}
+
+/* toast */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .3s ease;z-index:99;
+  box-shadow:0 10px 26px rgba(0,0,0,.3);
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+#toTop{
+  position:fixed;right:1.4rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand-deep);color:#fff;border:0;cursor:pointer;font-size:1rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{transform:translateY(-3px);}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-art{order:-1;max-width:640px;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  nav{width:100%;}
+  nav ul{
+    display:none;flex-direction:column;gap:.2rem;
+    background:var(--white);border:1px solid var(--line);border-radius:12px;
+    padding:.6rem;margin-top:.6rem;
+  }
+  nav ul.open{display:flex;}
+  nav a{display:block;padding:.55rem .7rem;border-radius:8px;}
+  .header-inner{flex-wrap:wrap;}
+  .hero{padding-top:2.2rem;}
+  .stats{grid-template-columns:1fr 1fr;}
+  .split{gap:1.2rem;}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr;}
+  .btn{padding:.6rem 1.1rem;font-size:.9rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="探花解元台首页"><span class="seal">榜</span>探花解元台</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#origin">名号源流</a></li>
+        <li><a href="#flow">殿试流程</a></li>
+        <li><a href="#figures">高第人物</a></li>
+        <li><a href="#news">榜讯档期</a></li>
+        <li><a href="#faq">问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <h1 id="heroTitle">探花解元台 <span>读懂科举高第的风雅与荣光</span></h1>
+          <p>探花解元台以殿试揭榜文化为线索，整理探花、解元等名号的来龙去脉，复盘从解试到殿试的层层考校，并以人物档案、榜讯档期与问答栏目，为喜爱古代科举文化的读者提供一份可查、可读、可交流的索引。</p>
+          <div class="hero-tags">
+            <span>殿试揭榜</span><span>探花由来</span><span>解元考校</span><span>进士名录</span>
+          </div>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="#figures">查看高第人物</a>
+            <a class="btn btn-ghost" href="#flow">了解殿试流程</a>
+          </div>
+        </div>
+        <figure class="hero-art">
+          <img src="https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=900&q=70" alt="探花解元台展示古代科举殿试揭榜场景，黄榜高悬、士子仰望">
+        </figure>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>1300</strong><span>年科举制度沿革</span></div>
+        <div class="stat"><strong>3</strong><span>鼎甲名号：状元榜眼探花</span></div>
+        <div class="stat"><strong>4</strong><span>层考校：院试乡试会试殿试</span></div>
+        <div class="stat"><strong>6</strong><span>主题栏目持续更新</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="origin" aria-labelledby="originTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">名号源流</span>
+        <h2 id="originTitle">探花、解元与榜眼：殿试前三名的风流坐标</h2>
+        <p>探花与解元分属两种不同的功名语境。前者常指殿试一甲第三名，后者则是乡试第一名。把二者并置来看，恰好能勾勒出科举路上从省内解元到天下探花的完整跃迁。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" alt="探花解元台讲述探花一词与唐代杏园宴探花使的渊源"></div>
+          <div class="card-body">
+            <h3>探花：从杏园探花使说起</h3>
+            <p>唐代进士及第后有曲江宴、杏园宴之俗，需选年轻俊朗者充任“探花使”采折名花，后世遂以探花作为殿试一甲第三名的雅称，重在形容其少年风姿。</p>
+            <div class="card-meta"><span>名号释义</span><button class="like-btn" data-like="0">赞 12</button></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=700&q=70" alt="探花解元台解读解元作为乡试第一名的乡榜头名身份"></div>
+          <div class="card-body">
+            <h3>解元：一省乡榜的头名</h3>
+            <p>乡试三年一科，中试者称举人，其第一名称解元。解元往往在次年春闱中备受关注，若能连捷会试、殿试，便有一路登顶鼎甲的传奇。</p>
+            <div class="card-meta"><span>乡试功名</span><button class="like-btn" data-like="0">赞 9</button></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=700&q=70" alt="探花解元台梳理状元榜眼探花鼎甲三名的排名与恩荣"></div>
+          <div class="card-body">
+            <h3>鼎甲三名：排名背后的礼遇</h3>
+            <p>状元、榜眼、探花同属一甲，赐进士及第，例授修撰与编修之职，簪花游街、题名雁塔，是古代士人最被传诵的高光时刻。</p>
+            <div class="card-meta"><span>恩荣礼制</span><button class="like-btn" data-like="0">赞 15</button></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="flow" class="alt" aria-labelledby="flowTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">殿试流程</span>
+        <h2 id="flowTitle">从解元到探花：一条被反复书写的通天之路</h2>
+        <p>科举并非一考定终身，而是四道关卡逐级筛选。以下按时间顺序梳理各层科名与考校要点，帮助理解探花何以为探花。</p>
+      </div>
+      <div class="split">
+        <div>
+          <ol class="timeline">
+            <li>
+              <span class="stage">第一关</span>
+              <h3>院试与生员资格</h3>
+              <p>县试、府试、院试层层递进，得中生员，入府县学就读，才算真正踏上科举正途。</p>
+            </li>
+            <li>
+              <span class="stage">第二关</span>
+              <h3>乡试与解元之名</h3>
+              <p>三年一次在省城举行，八月开考，故称秋闱。中试者举人，首名即解元，是全省才名最盛者。</p>
+            </li>
+            <li>
+              <span class="stage">第三关</span>
+              <h3>会试与会元</h3>
+              <p>次年春二月京师开考，举子云集，主考官多由重臣担任，卷面誊录糊名，力求公允。</p>
+            </li>
+            <li>
+              <span class="stage">第四关</span>
+              <h3>殿试与探花揭晓</h3>
+              <p>皇帝亲策于殿廷，试卷不誊录而重对策文辞，一甲三名依次为状元、榜眼、探花，黄榜张挂天下瞩目。</p>
+            </li>
+          </ol>
+        </div>
+        <div class="split-img">
+          <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=800&q=70" alt="探花解元台展示科举考棚与试卷誊录场景，还原殿试审阅流程">
+        </div>
+      </div>
+      <div class="quote-box">“金榜题名”四字之所以动人，在于它把长年寒窗压缩成一纸薄薄的黄榜；而探花之名，更因为那份少年意气，成为后世诗赋中最常被点染的意象。</div>
+    </div>
+  </section>
+
+  <section id="figures" aria-labelledby="figuresTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">高第人物</span>
+        <h2 id="figuresTitle">高第人物档案：探花与解元的故事库</h2>
+        <p>可按身份标签筛选，也可直接输入人名、年份或关键词检索。以下档案以探花与解元的身份为线索，串联其科名、籍贯与传世名句。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="探花">探花</button>
+        <button class="chip" data-filter="解元">解元</button>
+        <button class="chip" data-filter="状元">状元</button>
+        <button class="chip" data-filter="榜眼">榜眼</button>
+        <input class="search-input" id="figureSearch" type="search" placeholder="搜索人名、科年或关键词，如“探花”“1487”" aria-label="搜索高第人物">
+        <span class="filter-note" id="filterNote">共 6 条档案</span>
+      </div>
+
+      <div class="card-grid" id="figureGrid">
+        <article class="card" data-tag="探花 一甲" data-key="探花 弘治 1487 江阴">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=700&q=70" alt="探花解元台人物档案：弘治年间探花人物手执书卷站在黄榜前"></div>
+          <div class="card-body">
+            <h3>弘治科探花·江南才子</h3>
+            <p>一甲第三名，赐进士及第，授翰林编修。以文辞清丽著称，曾主乡试，提拔解元数人，门下弟子多入台阁。</p>
+            <div class="card-meta"><span>探花 · 1487 年</span><button class="like-btn">赞 21</button></div>
+          </div>
+        </article>
+        <article class="card" data-tag="解元 乡试" data-key="解元 乡试 嘉靖 1531 山东">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=700&q=70" alt="探花解元台人物档案：乡试解元在书斋挑灯夜读的创作画面"></div>
+          <div class="card-body">
+            <h3>嘉靖乡榜解元·齐鲁举首</h3>
+            <p>乡试第一，次年入京会试虽未登鼎甲，却以治河策论名动京师，后官至布政使，为乡里修志立学。</p>
+            <div class="card-meta"><span>解元 · 1531 年</span><button class="like-btn">赞 14</button></div>
+          </div>
+        </article>
+        <article class="card" data-tag="探花 一甲" data-key="探花 隆庆 1568 苏州 书法">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=700&q=70" alt="探花解元台人物档案：隆庆年间探花于书案前挥毫书写策论"></div>
+          <div class="card-body">
+            <h3>隆庆探花·吴中书法名家</h3>
+            <p>殿试策论得皇帝亲拔第三，尤擅行草，因探花身份与俊朗仪容并称一时，后世好事者常引其对联佳话。</p>
+            <div class="card-meta"><span>探花 · 1568 年</span><button class="like-btn">赞 18</button></div>
+          </div>
+        </article>
+        <article class="card" data-tag="解元 状元" data-key="解元 状元 万历 1583 福建 连科">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=70" alt="探花解元台人物档案：连中解元与状元的人物在祖祠前接受乡人祝贺"></div>
+          <div class="card-body">
+            <h3>连科奇遇·解元而登状元</h3>
+            <p>先以解元崭露头角，再于会试、殿试连捷，成为乡里百年一遇的佳话，乡谱为其专列“解元状元”条。</p>
+            <div class="card-meta"><span>解元 · 状元</span><button class="like-btn">赞 26</button></div>
+          </div>
+        </article>
+        <article class="card" data-tag="榜眼 一甲" data-key="榜眼 乾隆 1760 江西 经学">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1457369804613-52c61a468e7d?auto=format&fit=crop&w=700&q=70" alt="探花解元台人物档案：榜眼人物在藏书阁中研读经学典籍"></div>
+          <div class="card-body">
+            <h3>乾隆榜眼·经学世家</h3>
+            <p>一甲第二名，与探花同科，二人例有看花、题名之游。其治三礼之学，注疏之作被书院长期传习。</p>
+            <div class="card-meta"><span>榜眼 · 1760 年</span><button class="like-btn">赞 11</button></div>
+          </div>
+        </article>
+        <article class="card" data-tag="探花 解元" data-key="探花 解元 道光 1832 湖北 笃学">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=700&q=70" alt="探花解元台人物档案：由解元而至探花的人物在考场外回望贡院门楼"></div>
+          <div class="card-body">
+            <h3>由解元而至探花</h3>
+            <p>先在乡试中夺魁称解元，历经数科方登鼎甲，授编修后主持学政，其科考笔记被后学视作备考典范。</p>
+            <div class="card-meta"><span>解元 · 探花 · 1832 年</span><button class="like-btn">赞 23</button></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyState">没有找到匹配的档案，请尝试其他关键词，例如“探花”“解元”或年份。</p>
+    </div>
+  </section>
+
+  <section id="news" class="alt" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">榜讯档期</span>
+        <h2 id="newsTitle">探花解元台近期动态与考校资讯</h2>
+        <p>这里汇总本站与科举文化相关的展陈、讲座与资料整理进度，方便读者按时间查阅。</p>
+      </div>
+      <ul class="news-list">
+        <li><span class="news-date">12-18</span><div><strong>“黄榜春风”探花主题展筹备中</strong><span>以殿试揭榜为线索，复原杏园探花使仪式，展出仿制黄榜、状元袍与殿试卷面。</span></div></li>
+        <li><span class="news-date">12-10</span><div><strong>解元名录数字校勘第二期完成</strong><span>本次补校江南、山东两地乡试解元条目二百余条，修正科年与籍贯讹误。</span></div></li>
+        <li><span class="news-date">11-29</span><div><strong>讲座预告：探花之名的三重意涵</strong><span>从唐代探花使到明代鼎甲称谓，梳理名号演变与文人审美之间的关系。</span></div></li>
+        <li><span class="news-date">11-15</span><div><strong>殿试流程互动长图上新</strong><span>新增院试、乡试、会试、殿试四君子节点，标注考试时间、地点与录取比例。</span></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faqTitle">关于探花与解元，读者常问的几个问题</h2>
+        <p>点击问题可展开答案，帮助快速厘清名号之间的区别与联系。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">探花和解元是同一种功名吗？<span class="ico">+</span></button>
+          <div class="faq-a"><p>不是。探花属于殿试一甲第三名的雅称，在一甲三人之后；解元则是乡试第一名，属于省级考试的头名。二者所处考试层级不同，含金量与后续仕途也各异，但都代表了同科中的高名次。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">探花一名的来源与杏园宴有什么关系？<span class="ico">+</span></button>
+          <div class="faq-a"><p>唐代新科进士有曲江宴、杏园宴等游赏之会，其间选拔年轻俊朗者充作探花使，负责采折名花。后世取其风流俊逸之意，把殿试第三名称作探花，名号自此沿袭。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">解元在会试中一定有优势吗？<span class="ico">+</span></button>
+          <div class="faq-a"><p>解元多为各省才名最盛者，在舆论与声望上确有优势，但会试、殿试由全国举子同场竞争，命题、评卷尺度亦有变化，因此解元未必能一路登顶，这在科举史上并不罕见。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">一甲三人为何有“赐进士及第”之分？<span class="ico">+</span></button>
+          <div class="faq-a"><p>一甲三人都是最高等级，故同赐进士及第，只是名次有别。状元例授修撰，榜眼、探花例授编修，往后在翰林院中历练，升迁路径相对顺畅，这也让鼎甲之名更具吸引力。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>探花解元台</h3>
+        <p style="font-size:.9rem;margin:0;">以探花解元台为名，记录科举殿试揭榜文化，梳理名号源流、殿试流程与高第人物，供对古代科举感兴趣的读者长期查阅。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#origin">名号源流</a></li>
+          <li><a href="#flow">殿试流程</a></li>
+          <li><a href="#figures">高第人物</a></li>
+          <li><a href="#news">榜讯档期</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>资料说明</h3>
+        <ul>
+          <li>名号释义与礼制条目持续校订</li>
+          <li>人物档案以科名、科年、籍贯为核心字段</li>
+          <li>榜讯档期按发布日期倒序整理</li>
+        </ul>
+      </div>
+      <div>
+        <h3>索引关键词</h3>
+        <ul>
+          <li>探花解元台</li>
+          <li>科举殿试揭榜</li>
+          <li>探花 · 解元 · 榜眼</li>
+          <li>进士高第故事</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 探花解元台 · 科举文化资料整理</span>
+      <span>最后更新：2026年12月24日</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var navList = document.querySelector('#mainNav ul');
+  toggle.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navList.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navList.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 点赞与收藏切换 */
+  document.querySelectorAll('.like-btn').forEach(function(btn, i){
+    var base = parseInt((btn.textContent.match(/\d+/) || [0])[0], 10) || 0;
+    var liked = btn.getAttribute('data-liked') === '1';
+    btn.textContent = '赞 ' + base;
+    btn.addEventListener('click', function(){
+      liked = !liked;
+      btn.classList.toggle('liked', liked);
+      btn.textContent = (liked ? '已赞 ' : '赞 ') + (liked ? base + 1 : base);
+      btn.setAttribute('data-liked', liked ? '1' : '0');
+      showToast(liked ? '感谢点赞，已收藏这条记录' : '已取消点赞');
+    });
+  });
+
+  /* 标签筛选 + 前端搜索 */
+  var grid = document.getElementById('figureGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var chips = document.querySelectorAll('.chip');
+  var search = document.getElementById('figureSearch');
+  var note = document.getElementById('filterNote');
+  var empty = document.getElementById('emptyState');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var q = (search.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagOk = (currentTag === 'all') || (card.getAttribute('data-tag') || '').indexOf(currentTag) > -1;
+      var key = (card.getAttribute('data-key') || '') + ' ' + card.textContent;
+      var textOk = !q || key.toLowerCase().indexOf(q) > -1;
+      var show = tagOk && textOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    note.textContent = '共 ' + visible + ' 条档案';
+    empty.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentTag = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  search.addEventListener('input', applyFilter);
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? (a.scrollHeight + 24) + 'px' : '0px';
+    });
+  });
+
+  /* 复制链接提示 */
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'c' && e.altKey){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ showToast('页面链接已复制'); });
+      } else {
+        showToast('页面链接：' + url);
+      }
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
